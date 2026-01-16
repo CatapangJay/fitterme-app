@@ -1,0 +1,1021 @@
+{
+  "id": "glute-focus-6wk",
+  "name": "Glute Growth Builder",
+  "description": "A 6-week specialized glute development program with emphasis on hip thrusts, squats, and targeted glute exercises. Includes upper body work for balanced development.",
+  "durationWeeks": 6,
+  "difficulty": "beginner",
+  "targetMuscles": ["glutes", "hamstrings", "quads"],
+  "equipments": ["barbell", "dumbbell", "cable", "bands"],
+  "frequency": 4,
+  "note": "Train 4 days per week: 3 lower body focused days with glute emphasis, 1 upper body day. Minimum 48 hours between glute sessions.",
+  "weeks": [
+    {
+      "weekNumber": 1,
+      "phase": "Foundation",
+      "workouts": [
+        {
+          "day": 1,
+          "name": "Lower A - Hip Thrust Focus",
+          "exercises": [
+            {
+              "exerciseId": "0055",
+              "name": "barbell hip thrust",
+              "sets": 4,
+              "reps": "10-12",
+              "restSeconds": 120,
+              "rpe": "7-8",
+              "notes": "Focus on glute squeeze at top"
+            },
+            {
+              "exerciseId": "0043",
+              "name": "barbell squat",
+              "sets": 3,
+              "reps": "8-10",
+              "restSeconds": 180,
+              "rpe": "7",
+              "notes": "Full depth for glute activation"
+            },
+            {
+              "exerciseId": "0419",
+              "name": "dumbbell walking lunge",
+              "sets": 3,
+              "reps": "12 per leg",
+              "restSeconds": 90,
+              "rpe": "7",
+              "notes": "Long stride for glute emphasis"
+            },
+            {
+              "exerciseId": "0145",
+              "name": "cable pull-through",
+              "sets": 3,
+              "reps": "15-20",
+              "restSeconds": 60,
+              "rpe": "7",
+              "notes": "Hip hinge pattern"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "name": "Upper Body",
+          "exercises": [
+            {
+              "exerciseId": "0258",
+              "name": "dumbbell bench press",
+              "sets": 3,
+              "reps": "10-12",
+              "restSeconds": 120,
+              "rpe": "7",
+              "notes": "Maintain upper body strength"
+            },
+            {
+              "exerciseId": "0026",
+              "name": "bent over row",
+              "sets": 3,
+              "reps": "10-12",
+              "restSeconds": 120,
+              "rpe": "7",
+              "notes": "Back thickness"
+            },
+            {
+              "exerciseId": "0292",
+              "name": "dumbbell shoulder press",
+              "sets": 3,
+              "reps": "10-12",
+              "restSeconds": 90,
+              "rpe": "7",
+              "notes": "Shoulder development"
+            },
+            {
+              "exerciseId": "0039",
+              "name": "barbell curl",
+              "sets": 2,
+              "reps": "12-15",
+              "restSeconds": 60,
+              "rpe": "7",
+              "notes": "Arm work"
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "name": "Lower B - Squat Focus",
+          "exercises": [
+            {
+              "exerciseId": "0308",
+              "name": "sumo deadlift",
+              "sets": 4,
+              "reps": "8-10",
+              "restSeconds": 180,
+              "rpe": "7-8",
+              "notes": "Wide stance for glute recruitment"
+            },
+            {
+              "exerciseId": "0043",
+              "name": "barbell squat",
+              "sets": 4,
+              "reps": "10-12",
+              "restSeconds": 150,
+              "rpe": "7-8",
+              "notes": "Volume focus"
+            },
+            {
+              "exerciseId": "0061",
+              "name": "bulgarian split squat",
+              "sets": 3,
+              "reps": "10-12 per leg",
+              "restSeconds": 90,
+              "rpe": "7-8",
+              "notes": "Rear foot elevated"
+            },
+            {
+              "exerciseId": "0365",
+              "name": "leg curl",
+              "sets": 3,
+              "reps": "12-15",
+              "restSeconds": 60,
+              "rpe": "7",
+              "notes": "Hamstring isolation"
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "name": "Lower C - Glute Specialization",
+          "exercises": [
+            {
+              "exerciseId": "0055",
+              "name": "barbell hip thrust",
+              "sets": 4,
+              "reps": "12-15",
+              "restSeconds": 120,
+              "rpe": "8",
+              "notes": "Higher reps for pump"
+            },
+            {
+              "exerciseId": "0388",
+              "name": "romanian deadlift",
+              "sets": 3,
+              "reps": "10-12",
+              "restSeconds": 120,
+              "rpe": "7-8",
+              "notes": "Glute and hamstring stretch"
+            },
+            {
+              "exerciseId": "0147",
+              "name": "cable kickback",
+              "sets": 3,
+              "reps": "15-20 per leg",
+              "restSeconds": 60,
+              "rpe": "7-8",
+              "notes": "Isolation work"
+            },
+            {
+              "exerciseId": "1348",
+              "name": "glute bridge",
+              "sets": 3,
+              "reps": "20-25",
+              "restSeconds": 60,
+              "rpe": "8",
+              "notes": "Bodyweight burnout"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekNumber": 2,
+      "phase": "Foundation",
+      "workouts": [
+        {
+          "day": 1,
+          "name": "Lower A - Hip Thrust Focus",
+          "exercises": [
+            {
+              "exerciseId": "0055",
+              "name": "barbell hip thrust",
+              "sets": 4,
+              "reps": "10-12",
+              "restSeconds": 120,
+              "rpe": "8",
+              "notes": "Increase weight from week 1"
+            },
+            {
+              "exerciseId": "0043",
+              "name": "barbell squat",
+              "sets": 4,
+              "reps": "8-10",
+              "restSeconds": 180,
+              "rpe": "7-8",
+              "notes": "Progressive overload"
+            },
+            {
+              "exerciseId": "0419",
+              "name": "dumbbell walking lunge",
+              "sets": 3,
+              "reps": "12 per leg",
+              "restSeconds": 90,
+              "rpe": "7-8",
+              "notes": "Heavier dumbbells"
+            },
+            {
+              "exerciseId": "0145",
+              "name": "cable pull-through",
+              "sets": 3,
+              "reps": "15-20",
+              "restSeconds": 60,
+              "rpe": "7-8",
+              "notes": "Mind-muscle connection"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "name": "Upper Body",
+          "exercises": [
+            {
+              "exerciseId": "0258",
+              "name": "dumbbell bench press",
+              "sets": 3,
+              "reps": "10-12",
+              "restSeconds": 120,
+              "rpe": "7-8",
+              "notes": "Slight increase"
+            },
+            {
+              "exerciseId": "0026",
+              "name": "bent over row",
+              "sets": 3,
+              "reps": "10-12",
+              "restSeconds": 120,
+              "rpe": "7-8",
+              "notes": "Progressive load"
+            },
+            {
+              "exerciseId": "0292",
+              "name": "dumbbell shoulder press",
+              "sets": 3,
+              "reps": "10-12",
+              "restSeconds": 90,
+              "rpe": "7-8",
+              "notes": "Controlled tempo"
+            },
+            {
+              "exerciseId": "0039",
+              "name": "barbell curl",
+              "sets": 2,
+              "reps": "12-15",
+              "restSeconds": 60,
+              "rpe": "7",
+              "notes": "Maintenance work"
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "name": "Lower B - Squat Focus",
+          "exercises": [
+            {
+              "exerciseId": "0308",
+              "name": "sumo deadlift",
+              "sets": 4,
+              "reps": "8-10",
+              "restSeconds": 180,
+              "rpe": "8",
+              "notes": "Increase load"
+            },
+            {
+              "exerciseId": "0043",
+              "name": "barbell squat",
+              "sets": 4,
+              "reps": "10-12",
+              "restSeconds": 150,
+              "rpe": "8",
+              "notes": "Volume increase"
+            },
+            {
+              "exerciseId": "0061",
+              "name": "bulgarian split squat",
+              "sets": 3,
+              "reps": "10-12 per leg",
+              "restSeconds": 90,
+              "rpe": "8",
+              "notes": "Heavier weight"
+            },
+            {
+              "exerciseId": "0365",
+              "name": "leg curl",
+              "sets": 3,
+              "reps": "12-15",
+              "restSeconds": 60,
+              "rpe": "7-8",
+              "notes": "Controlled eccentric"
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "name": "Lower C - Glute Specialization",
+          "exercises": [
+            {
+              "exerciseId": "0055",
+              "name": "barbell hip thrust",
+              "sets": 4,
+              "reps": "12-15",
+              "restSeconds": 120,
+              "rpe": "8-9",
+              "notes": "Push the intensity"
+            },
+            {
+              "exerciseId": "0388",
+              "name": "romanian deadlift",
+              "sets": 3,
+              "reps": "10-12",
+              "restSeconds": 120,
+              "rpe": "8",
+              "notes": "Feel the stretch"
+            },
+            {
+              "exerciseId": "0147",
+              "name": "cable kickback",
+              "sets": 3,
+              "reps": "15-20 per leg",
+              "restSeconds": 60,
+              "rpe": "8",
+              "notes": "Peak contraction"
+            },
+            {
+              "exerciseId": "1348",
+              "name": "glute bridge",
+              "sets": 3,
+              "reps": "20-25",
+              "restSeconds": 60,
+              "rpe": "8-9",
+              "notes": "Squeeze hard"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekNumber": 3,
+      "phase": "Volume Build",
+      "workouts": [
+        {
+          "day": 1,
+          "name": "Lower A - Hip Thrust Heavy",
+          "exercises": [
+            {
+              "exerciseId": "0055",
+              "name": "barbell hip thrust",
+              "sets": 5,
+              "reps": "8-10",
+              "restSeconds": 150,
+              "rpe": "8-9",
+              "notes": "Heavier weight, add set"
+            },
+            {
+              "exerciseId": "0043",
+              "name": "barbell squat",
+              "sets": 4,
+              "reps": "10-12",
+              "restSeconds": 180,
+              "rpe": "8",
+              "notes": "Volume phase"
+            },
+            {
+              "exerciseId": "0419",
+              "name": "dumbbell walking lunge",
+              "sets": 4,
+              "reps": "12 per leg",
+              "restSeconds": 90,
+              "rpe": "8",
+              "notes": "Add 1 set"
+            },
+            {
+              "exerciseId": "0145",
+              "name": "cable pull-through",
+              "sets": 4,
+              "reps": "15-20",
+              "restSeconds": 60,
+              "rpe": "8",
+              "notes": "More volume"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "name": "Upper Body",
+          "exercises": [
+            {
+              "exerciseId": "0258",
+              "name": "dumbbell bench press",
+              "sets": 3,
+              "reps": "10-12",
+              "restSeconds": 120,
+              "rpe": "7-8",
+              "notes": "Steady progress"
+            },
+            {
+              "exerciseId": "0026",
+              "name": "bent over row",
+              "sets": 3,
+              "reps": "10-12",
+              "restSeconds": 120,
+              "rpe": "7-8",
+              "notes": "Quality reps"
+            },
+            {
+              "exerciseId": "0292",
+              "name": "dumbbell shoulder press",
+              "sets": 3,
+              "reps": "10-12",
+              "restSeconds": 90,
+              "rpe": "7-8",
+              "notes": "Full ROM"
+            },
+            {
+              "exerciseId": "0039",
+              "name": "barbell curl",
+              "sets": 2,
+              "reps": "12-15",
+              "restSeconds": 60,
+              "rpe": "7",
+              "notes": "Arm maintenance"
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "name": "Lower B - Squat Volume",
+          "exercises": [
+            {
+              "exerciseId": "0308",
+              "name": "sumo deadlift",
+              "sets": 5,
+              "reps": "6-8",
+              "restSeconds": 180,
+              "rpe": "8-9",
+              "notes": "Strength work"
+            },
+            {
+              "exerciseId": "0043",
+              "name": "barbell squat",
+              "sets": 5,
+              "reps": "10-12",
+              "restSeconds": 150,
+              "rpe": "8-9",
+              "notes": "Peak volume"
+            },
+            {
+              "exerciseId": "0061",
+              "name": "bulgarian split squat",
+              "sets": 4,
+              "reps": "10-12 per leg",
+              "restSeconds": 90,
+              "rpe": "8-9",
+              "notes": "Add 1 set"
+            },
+            {
+              "exerciseId": "0365",
+              "name": "leg curl",
+              "sets": 4,
+              "reps": "12-15",
+              "restSeconds": 60,
+              "rpe": "8",
+              "notes": "Volume up"
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "name": "Lower C - Glute Pump",
+          "exercises": [
+            {
+              "exerciseId": "0055",
+              "name": "barbell hip thrust",
+              "sets": 5,
+              "reps": "12-15",
+              "restSeconds": 120,
+              "rpe": "9",
+              "notes": "Maximum pump"
+            },
+            {
+              "exerciseId": "0388",
+              "name": "romanian deadlift",
+              "sets": 4,
+              "reps": "10-12",
+              "restSeconds": 120,
+              "rpe": "8-9",
+              "notes": "Add 1 set"
+            },
+            {
+              "exerciseId": "0147",
+              "name": "cable kickback",
+              "sets": 4,
+              "reps": "15-20 per leg",
+              "restSeconds": 60,
+              "rpe": "8-9",
+              "notes": "Constant tension"
+            },
+            {
+              "exerciseId": "1348",
+              "name": "glute bridge",
+              "sets": 4,
+              "reps": "20-25",
+              "restSeconds": 60,
+              "rpe": "9",
+              "notes": "Burnout finisher"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekNumber": 4,
+      "phase": "Volume Build",
+      "workouts": [
+        {
+          "day": 1,
+          "name": "Lower A - Peak Volume",
+          "exercises": [
+            {
+              "exerciseId": "0055",
+              "name": "barbell hip thrust",
+              "sets": 5,
+              "reps": "8-10",
+              "restSeconds": 150,
+              "rpe": "9",
+              "notes": "Maximum weight this week"
+            },
+            {
+              "exerciseId": "0043",
+              "name": "barbell squat",
+              "sets": 5,
+              "reps": "10-12",
+              "restSeconds": 180,
+              "rpe": "8-9",
+              "notes": "Push the volume"
+            },
+            {
+              "exerciseId": "0419",
+              "name": "dumbbell walking lunge",
+              "sets": 4,
+              "reps": "12 per leg",
+              "restSeconds": 90,
+              "rpe": "8-9",
+              "notes": "Heaviest weights yet"
+            },
+            {
+              "exerciseId": "0145",
+              "name": "cable pull-through",
+              "sets": 4,
+              "reps": "15-20",
+              "restSeconds": 60,
+              "rpe": "8-9",
+              "notes": "High intensity"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "name": "Upper Body",
+          "exercises": [
+            {
+              "exerciseId": "0258",
+              "name": "dumbbell bench press",
+              "sets": 3,
+              "reps": "10-12",
+              "restSeconds": 120,
+              "rpe": "8",
+              "notes": "Maintain strength"
+            },
+            {
+              "exerciseId": "0026",
+              "name": "bent over row",
+              "sets": 3,
+              "reps": "10-12",
+              "restSeconds": 120,
+              "rpe": "8",
+              "notes": "Strong pulls"
+            },
+            {
+              "exerciseId": "0292",
+              "name": "dumbbell shoulder press",
+              "sets": 3,
+              "reps": "10-12",
+              "restSeconds": 90,
+              "rpe": "8",
+              "notes": "Controlled reps"
+            },
+            {
+              "exerciseId": "0039",
+              "name": "barbell curl",
+              "sets": 2,
+              "reps": "12-15",
+              "restSeconds": 60,
+              "rpe": "7",
+              "notes": "Light work"
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "name": "Lower B - Maximum Volume",
+          "exercises": [
+            {
+              "exerciseId": "0308",
+              "name": "sumo deadlift",
+              "sets": 5,
+              "reps": "6-8",
+              "restSeconds": 180,
+              "rpe": "9",
+              "notes": "Peak week"
+            },
+            {
+              "exerciseId": "0043",
+              "name": "barbell squat",
+              "sets": 5,
+              "reps": "10-12",
+              "restSeconds": 150,
+              "rpe": "9",
+              "notes": "All-out effort"
+            },
+            {
+              "exerciseId": "0061",
+              "name": "bulgarian split squat",
+              "sets": 4,
+              "reps": "10-12 per leg",
+              "restSeconds": 90,
+              "rpe": "9",
+              "notes": "Maximum load"
+            },
+            {
+              "exerciseId": "0365",
+              "name": "leg curl",
+              "sets": 4,
+              "reps": "12-15",
+              "restSeconds": 60,
+              "rpe": "8-9",
+              "notes": "Peak volume"
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "name": "Lower C - Glute Overload",
+          "exercises": [
+            {
+              "exerciseId": "0055",
+              "name": "barbell hip thrust",
+              "sets": 5,
+              "reps": "12-15",
+              "restSeconds": 120,
+              "rpe": "9-10",
+              "notes": "Maximum effort week"
+            },
+            {
+              "exerciseId": "0388",
+              "name": "romanian deadlift",
+              "sets": 4,
+              "reps": "10-12",
+              "restSeconds": 120,
+              "rpe": "9",
+              "notes": "Heavy stretch"
+            },
+            {
+              "exerciseId": "0147",
+              "name": "cable kickback",
+              "sets": 4,
+              "reps": "15-20 per leg",
+              "restSeconds": 60,
+              "rpe": "9",
+              "notes": "Perfect form"
+            },
+            {
+              "exerciseId": "1348",
+              "name": "glute bridge",
+              "sets": 4,
+              "reps": "25-30",
+              "restSeconds": 60,
+              "rpe": "9-10",
+              "notes": "Absolute burnout"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekNumber": 5,
+      "phase": "Consolidation",
+      "workouts": [
+        {
+          "day": 1,
+          "name": "Lower A - Strength Focus",
+          "exercises": [
+            {
+              "exerciseId": "0055",
+              "name": "barbell hip thrust",
+              "sets": 4,
+              "reps": "6-8",
+              "restSeconds": 180,
+              "rpe": "8-9",
+              "notes": "Lower reps, heavier weight"
+            },
+            {
+              "exerciseId": "0043",
+              "name": "barbell squat",
+              "sets": 4,
+              "reps": "8-10",
+              "restSeconds": 180,
+              "rpe": "8",
+              "notes": "Strength consolidation"
+            },
+            {
+              "exerciseId": "0419",
+              "name": "dumbbell walking lunge",
+              "sets": 3,
+              "reps": "10 per leg",
+              "restSeconds": 90,
+              "rpe": "7-8",
+              "notes": "Quality over quantity"
+            },
+            {
+              "exerciseId": "0145",
+              "name": "cable pull-through",
+              "sets": 3,
+              "reps": "12-15",
+              "restSeconds": 60,
+              "rpe": "7",
+              "notes": "Reduced volume"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "name": "Upper Body",
+          "exercises": [
+            {
+              "exerciseId": "0258",
+              "name": "dumbbell bench press",
+              "sets": 3,
+              "reps": "10-12",
+              "restSeconds": 120,
+              "rpe": "7-8",
+              "notes": "Maintenance mode"
+            },
+            {
+              "exerciseId": "0026",
+              "name": "bent over row",
+              "sets": 3,
+              "reps": "10-12",
+              "restSeconds": 120,
+              "rpe": "7-8",
+              "notes": "Steady work"
+            },
+            {
+              "exerciseId": "0292",
+              "name": "dumbbell shoulder press",
+              "sets": 3,
+              "reps": "10-12",
+              "restSeconds": 90,
+              "rpe": "7",
+              "notes": "Controlled pace"
+            },
+            {
+              "exerciseId": "0039",
+              "name": "barbell curl",
+              "sets": 2,
+              "reps": "12-15",
+              "restSeconds": 60,
+              "rpe": "6-7",
+              "notes": "Light finish"
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "name": "Lower B - Power Work",
+          "exercises": [
+            {
+              "exerciseId": "0308",
+              "name": "sumo deadlift",
+              "sets": 4,
+              "reps": "5-7",
+              "restSeconds": 180,
+              "rpe": "8-9",
+              "notes": "Power focus"
+            },
+            {
+              "exerciseId": "0043",
+              "name": "barbell squat",
+              "sets": 4,
+              "reps": "8-10",
+              "restSeconds": 150,
+              "rpe": "8",
+              "notes": "Quality sets"
+            },
+            {
+              "exerciseId": "0061",
+              "name": "bulgarian split squat",
+              "sets": 3,
+              "reps": "8-10 per leg",
+              "restSeconds": 90,
+              "rpe": "7-8",
+              "notes": "Lower volume"
+            },
+            {
+              "exerciseId": "0365",
+              "name": "leg curl",
+              "sets": 3,
+              "reps": "10-12",
+              "restSeconds": 60,
+              "rpe": "7",
+              "notes": "Recovery work"
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "name": "Lower C - Glute Quality",
+          "exercises": [
+            {
+              "exerciseId": "0055",
+              "name": "barbell hip thrust",
+              "sets": 4,
+              "reps": "10-12",
+              "restSeconds": 120,
+              "rpe": "8",
+              "notes": "Moderate intensity"
+            },
+            {
+              "exerciseId": "0388",
+              "name": "romanian deadlift",
+              "sets": 3,
+              "reps": "8-10",
+              "restSeconds": 120,
+              "rpe": "7-8",
+              "notes": "Perfect form"
+            },
+            {
+              "exerciseId": "0147",
+              "name": "cable kickback",
+              "sets": 3,
+              "reps": "12-15 per leg",
+              "restSeconds": 60,
+              "rpe": "7-8",
+              "notes": "Mind-muscle connection"
+            },
+            {
+              "exerciseId": "1348",
+              "name": "glute bridge",
+              "sets": 3,
+              "reps": "20-25",
+              "restSeconds": 60,
+              "rpe": "7-8",
+              "notes": "Quality contractions"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekNumber": 6,
+      "phase": "Deload",
+      "workouts": [
+        {
+          "day": 1,
+          "name": "Lower A - Active Recovery",
+          "exercises": [
+            {
+              "exerciseId": "0055",
+              "name": "barbell hip thrust",
+              "sets": 3,
+              "reps": "10-12",
+              "restSeconds": 120,
+              "rpe": "6",
+              "notes": "60% of max weight"
+            },
+            {
+              "exerciseId": "0043",
+              "name": "barbell squat",
+              "sets": 3,
+              "reps": "8-10",
+              "restSeconds": 150,
+              "rpe": "6",
+              "notes": "Light recovery work"
+            },
+            {
+              "exerciseId": "0419",
+              "name": "dumbbell walking lunge",
+              "sets": 2,
+              "reps": "10 per leg",
+              "restSeconds": 90,
+              "rpe": "5-6",
+              "notes": "Movement quality"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "name": "Upper Body - Light",
+          "exercises": [
+            {
+              "exerciseId": "0258",
+              "name": "dumbbell bench press",
+              "sets": 2,
+              "reps": "10-12",
+              "restSeconds": 120,
+              "rpe": "6",
+              "notes": "Recovery session"
+            },
+            {
+              "exerciseId": "0026",
+              "name": "bent over row",
+              "sets": 2,
+              "reps": "10-12",
+              "restSeconds": 120,
+              "rpe": "6",
+              "notes": "Light work"
+            },
+            {
+              "exerciseId": "0292",
+              "name": "dumbbell shoulder press",
+              "sets": 2,
+              "reps": "10-12",
+              "restSeconds": 90,
+              "rpe": "5-6",
+              "notes": "Easy session"
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "name": "Lower B - Recovery",
+          "exercises": [
+            {
+              "exerciseId": "0308",
+              "name": "sumo deadlift",
+              "sets": 3,
+              "reps": "8-10",
+              "restSeconds": 150,
+              "rpe": "6",
+              "notes": "Technique focus"
+            },
+            {
+              "exerciseId": "0043",
+              "name": "barbell squat",
+              "sets": 3,
+              "reps": "8-10",
+              "restSeconds": 150,
+              "rpe": "6",
+              "notes": "Light deload"
+            },
+            {
+              "exerciseId": "0061",
+              "name": "bulgarian split squat",
+              "sets": 2,
+              "reps": "10 per leg",
+              "restSeconds": 90,
+              "rpe": "6",
+              "notes": "Movement practice"
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "name": "Lower C - Light Glute Work",
+          "exercises": [
+            {
+              "exerciseId": "0055",
+              "name": "barbell hip thrust",
+              "sets": 3,
+              "reps": "12-15",
+              "restSeconds": 120,
+              "rpe": "5-6",
+              "notes": "Blood flow work"
+            },
+            {
+              "exerciseId": "0388",
+              "name": "romanian deadlift",
+              "sets": 2,
+              "reps": "10-12",
+              "restSeconds": 120,
+              "rpe": "5-6",
+              "notes": "Stretch focus"
+            },
+            {
+              "exerciseId": "1348",
+              "name": "glute bridge",
+              "sets": 2,
+              "reps": "20-25",
+              "restSeconds": 60,
+              "rpe": "5",
+              "notes": "Recovery activation"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

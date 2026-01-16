@@ -1,0 +1,697 @@
+{
+  "id": "chest-hypertrophy-8wk",
+  "name": "Chest Hypertrophy Mastery",
+  "description": "An 8-week progressive overload program designed to maximize chest muscle growth through strategic periodization. Combines heavy pressing, high-volume work, and targeted isolation exercises.",
+  "durationWeeks": 8,
+  "difficulty": "intermediate",
+  "targetMuscles": ["pecs", "front delts", "triceps"],
+  "equipments": ["barbell", "dumbbell", "cable", "bench"],
+  "frequency": 2,
+  "note": "Train chest 2x per week with at least 48 hours recovery between sessions. Progressive overload each week.",
+  "weeks": [
+    {
+      "weekNumber": 1,
+      "phase": "Foundation - Volume Accumulation",
+      "workouts": [
+        {
+          "day": 1,
+          "name": "Chest A - Compound Focus",
+          "exercises": [
+            {
+              "exerciseId": "0007",
+              "name": "barbell bench press",
+              "sets": 4,
+              "reps": "8-10",
+              "restSeconds": 180,
+              "rpe": "7-8",
+              "notes": "Focus on form, controlled tempo"
+            },
+            {
+              "exerciseId": "0339",
+              "name": "incline dumbbell press",
+              "sets": 3,
+              "reps": "10-12",
+              "restSeconds": 120,
+              "rpe": "7-8",
+              "notes": "Upper chest emphasis"
+            },
+            {
+              "exerciseId": "0264",
+              "name": "dumbbell flyes",
+              "sets": 3,
+              "reps": "12-15",
+              "restSeconds": 90,
+              "rpe": "7",
+              "notes": "Stretch focus"
+            },
+            {
+              "exerciseId": "0101",
+              "name": "cable crossover",
+              "sets": 3,
+              "reps": "12-15",
+              "restSeconds": 60,
+              "rpe": "8",
+              "notes": "Constant tension"
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "name": "Chest B - Volume Focus",
+          "exercises": [
+            {
+              "exerciseId": "0340",
+              "name": "incline barbell press",
+              "sets": 4,
+              "reps": "8-10",
+              "restSeconds": 180,
+              "rpe": "7-8",
+              "notes": "Upper chest priority"
+            },
+            {
+              "exerciseId": "0258",
+              "name": "dumbbell bench press",
+              "sets": 3,
+              "reps": "10-12",
+              "restSeconds": 120,
+              "rpe": "7-8",
+              "notes": "Full ROM"
+            },
+            {
+              "exerciseId": "0166",
+              "name": "chest dips",
+              "sets": 3,
+              "reps": "8-12",
+              "restSeconds": 120,
+              "rpe": "7-8",
+              "notes": "Lean forward for chest activation"
+            },
+            {
+              "exerciseId": "0146",
+              "name": "cable flyes",
+              "sets": 3,
+              "reps": "15-20",
+              "restSeconds": 60,
+              "rpe": "7",
+              "notes": "Pump finisher"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekNumber": 2,
+      "phase": "Foundation - Volume Accumulation",
+      "workouts": [
+        {
+          "day": 1,
+          "name": "Chest A - Compound Focus",
+          "exercises": [
+            {
+              "exerciseId": "0007",
+              "name": "barbell bench press",
+              "sets": 4,
+              "reps": "8-10",
+              "restSeconds": 180,
+              "rpe": "8",
+              "notes": "Increase weight from week 1"
+            },
+            {
+              "exerciseId": "0339",
+              "name": "incline dumbbell press",
+              "sets": 4,
+              "reps": "10-12",
+              "restSeconds": 120,
+              "rpe": "8",
+              "notes": "Add 1 set"
+            },
+            {
+              "exerciseId": "0264",
+              "name": "dumbbell flyes",
+              "sets": 3,
+              "reps": "12-15",
+              "restSeconds": 90,
+              "rpe": "7-8",
+              "notes": "Deep stretch"
+            },
+            {
+              "exerciseId": "0101",
+              "name": "cable crossover",
+              "sets": 3,
+              "reps": "12-15",
+              "restSeconds": 60,
+              "rpe": "8-9",
+              "notes": "Increase resistance"
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "name": "Chest B - Volume Focus",
+          "exercises": [
+            {
+              "exerciseId": "0340",
+              "name": "incline barbell press",
+              "sets": 4,
+              "reps": "8-10",
+              "restSeconds": 180,
+              "rpe": "8",
+              "notes": "Progressive overload"
+            },
+            {
+              "exerciseId": "0258",
+              "name": "dumbbell bench press",
+              "sets": 4,
+              "reps": "10-12",
+              "restSeconds": 120,
+              "rpe": "8",
+              "notes": "Add 1 set"
+            },
+            {
+              "exerciseId": "0166",
+              "name": "chest dips",
+              "sets": 3,
+              "reps": "8-12",
+              "restSeconds": 120,
+              "rpe": "8",
+              "notes": "Add weight if possible"
+            },
+            {
+              "exerciseId": "0146",
+              "name": "cable flyes",
+              "sets": 3,
+              "reps": "15-20",
+              "restSeconds": 60,
+              "rpe": "8",
+              "notes": "Maximum pump"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekNumber": 3,
+      "phase": "Hypertrophy - High Volume",
+      "workouts": [
+        {
+          "day": 1,
+          "name": "Chest A - Volume Push",
+          "exercises": [
+            {
+              "exerciseId": "0007",
+              "name": "barbell bench press",
+              "sets": 5,
+              "reps": "10-12",
+              "restSeconds": 150,
+              "rpe": "8",
+              "notes": "Higher reps, shorter rest"
+            },
+            {
+              "exerciseId": "0339",
+              "name": "incline dumbbell press",
+              "sets": 4,
+              "reps": "12-15",
+              "restSeconds": 120,
+              "rpe": "8-9",
+              "notes": "Volume focus"
+            },
+            {
+              "exerciseId": "0264",
+              "name": "dumbbell flyes",
+              "sets": 4,
+              "reps": "15-20",
+              "restSeconds": 90,
+              "rpe": "8",
+              "notes": "High rep range"
+            },
+            {
+              "exerciseId": "0101",
+              "name": "cable crossover",
+              "sets": 4,
+              "reps": "15-20",
+              "restSeconds": 60,
+              "rpe": "9",
+              "notes": "Constant tension"
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "name": "Chest B - Volume Overload",
+          "exercises": [
+            {
+              "exerciseId": "0340",
+              "name": "incline barbell press",
+              "sets": 5,
+              "reps": "10-12",
+              "restSeconds": 150,
+              "rpe": "8",
+              "notes": "Volume phase"
+            },
+            {
+              "exerciseId": "0258",
+              "name": "dumbbell bench press",
+              "sets": 4,
+              "reps": "12-15",
+              "restSeconds": 120,
+              "rpe": "8-9",
+              "notes": "Pump work"
+            },
+            {
+              "exerciseId": "0166",
+              "name": "chest dips",
+              "sets": 4,
+              "reps": "10-15",
+              "restSeconds": 120,
+              "rpe": "8-9",
+              "notes": "Weighted if possible"
+            },
+            {
+              "exerciseId": "0146",
+              "name": "cable flyes",
+              "sets": 4,
+              "reps": "20-25",
+              "restSeconds": 60,
+              "rpe": "8-9",
+              "notes": "High rep finisher"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekNumber": 4,
+      "phase": "Hypertrophy - High Volume",
+      "workouts": [
+        {
+          "day": 1,
+          "name": "Chest A - Peak Volume",
+          "exercises": [
+            {
+              "exerciseId": "0007",
+              "name": "barbell bench press",
+              "sets": 5,
+              "reps": "10-12",
+              "restSeconds": 150,
+              "rpe": "8-9",
+              "notes": "Maximum volume week"
+            },
+            {
+              "exerciseId": "0339",
+              "name": "incline dumbbell press",
+              "sets": 5,
+              "reps": "12-15",
+              "restSeconds": 120,
+              "rpe": "9",
+              "notes": "Push the volume"
+            },
+            {
+              "exerciseId": "0264",
+              "name": "dumbbell flyes",
+              "sets": 4,
+              "reps": "15-20",
+              "restSeconds": 90,
+              "rpe": "8-9",
+              "notes": "Deep stretch"
+            },
+            {
+              "exerciseId": "0101",
+              "name": "cable crossover",
+              "sets": 4,
+              "reps": "15-20",
+              "restSeconds": 60,
+              "rpe": "9",
+              "notes": "Maximum pump"
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "name": "Chest B - Peak Volume",
+          "exercises": [
+            {
+              "exerciseId": "0340",
+              "name": "incline barbell press",
+              "sets": 5,
+              "reps": "10-12",
+              "restSeconds": 150,
+              "rpe": "8-9",
+              "notes": "Peak volume"
+            },
+            {
+              "exerciseId": "0258",
+              "name": "dumbbell bench press",
+              "sets": 5,
+              "reps": "12-15",
+              "restSeconds": 120,
+              "rpe": "9",
+              "notes": "Maximum work capacity"
+            },
+            {
+              "exerciseId": "0166",
+              "name": "chest dips",
+              "sets": 4,
+              "reps": "10-15",
+              "restSeconds": 120,
+              "rpe": "9",
+              "notes": "Heavy weight"
+            },
+            {
+              "exerciseId": "0146",
+              "name": "cable flyes",
+              "sets": 4,
+              "reps": "20-25",
+              "restSeconds": 60,
+              "rpe": "9",
+              "notes": "Burnout"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekNumber": 5,
+      "phase": "Strength - Intensity",
+      "workouts": [
+        {
+          "day": 1,
+          "name": "Chest A - Heavy Compound",
+          "exercises": [
+            {
+              "exerciseId": "0007",
+              "name": "barbell bench press",
+              "sets": 5,
+              "reps": "4-6",
+              "restSeconds": 240,
+              "rpe": "9",
+              "notes": "Heavy weight, low reps"
+            },
+            {
+              "exerciseId": "0339",
+              "name": "incline dumbbell press",
+              "sets": 4,
+              "reps": "6-8",
+              "restSeconds": 180,
+              "rpe": "8-9",
+              "notes": "Strength focus"
+            },
+            {
+              "exerciseId": "0264",
+              "name": "dumbbell flyes",
+              "sets": 3,
+              "reps": "10-12",
+              "restSeconds": 120,
+              "rpe": "7-8",
+              "notes": "Lower volume"
+            },
+            {
+              "exerciseId": "0101",
+              "name": "cable crossover",
+              "sets": 3,
+              "reps": "12-15",
+              "restSeconds": 90,
+              "rpe": "7-8",
+              "notes": "Controlled"
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "name": "Chest B - Power Focus",
+          "exercises": [
+            {
+              "exerciseId": "0340",
+              "name": "incline barbell press",
+              "sets": 5,
+              "reps": "4-6",
+              "restSeconds": 240,
+              "rpe": "9",
+              "notes": "Max strength"
+            },
+            {
+              "exerciseId": "0258",
+              "name": "dumbbell bench press",
+              "sets": 4,
+              "reps": "6-8",
+              "restSeconds": 180,
+              "rpe": "8-9",
+              "notes": "Heavy load"
+            },
+            {
+              "exerciseId": "0166",
+              "name": "chest dips",
+              "sets": 3,
+              "reps": "6-8",
+              "restSeconds": 180,
+              "rpe": "8-9",
+              "notes": "Maximize weight"
+            },
+            {
+              "exerciseId": "0146",
+              "name": "cable flyes",
+              "sets": 3,
+              "reps": "12-15",
+              "restSeconds": 90,
+              "rpe": "7",
+              "notes": "Recovery work"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekNumber": 6,
+      "phase": "Strength - Intensity",
+      "workouts": [
+        {
+          "day": 1,
+          "name": "Chest A - Maximum Intensity",
+          "exercises": [
+            {
+              "exerciseId": "0007",
+              "name": "barbell bench press",
+              "sets": 5,
+              "reps": "3-5",
+              "restSeconds": 300,
+              "rpe": "9-10",
+              "notes": "Peak strength week"
+            },
+            {
+              "exerciseId": "0339",
+              "name": "incline dumbbell press",
+              "sets": 4,
+              "reps": "5-7",
+              "restSeconds": 180,
+              "rpe": "9",
+              "notes": "Heavy weight"
+            },
+            {
+              "exerciseId": "0264",
+              "name": "dumbbell flyes",
+              "sets": 3,
+              "reps": "8-10",
+              "restSeconds": 120,
+              "rpe": "7",
+              "notes": "Lighter work"
+            },
+            {
+              "exerciseId": "0101",
+              "name": "cable crossover",
+              "sets": 3,
+              "reps": "12-15",
+              "restSeconds": 90,
+              "rpe": "7",
+              "notes": "Pump work"
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "name": "Chest B - Peak Intensity",
+          "exercises": [
+            {
+              "exerciseId": "0340",
+              "name": "incline barbell press",
+              "sets": 5,
+              "reps": "3-5",
+              "restSeconds": 300,
+              "rpe": "9-10",
+              "notes": "Maximum load"
+            },
+            {
+              "exerciseId": "0258",
+              "name": "dumbbell bench press",
+              "sets": 4,
+              "reps": "5-7",
+              "restSeconds": 180,
+              "rpe": "9",
+              "notes": "Near-maximal effort"
+            },
+            {
+              "exerciseId": "0166",
+              "name": "chest dips",
+              "sets": 3,
+              "reps": "5-7",
+              "restSeconds": 180,
+              "rpe": "9",
+              "notes": "Maximum weight possible"
+            },
+            {
+              "exerciseId": "0146",
+              "name": "cable flyes",
+              "sets": 3,
+              "reps": "12-15",
+              "restSeconds": 90,
+              "rpe": "6-7",
+              "notes": "Active recovery"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekNumber": 7,
+      "phase": "Peak - Tapering",
+      "workouts": [
+        {
+          "day": 1,
+          "name": "Chest A - Power Taper",
+          "exercises": [
+            {
+              "exerciseId": "0007",
+              "name": "barbell bench press",
+              "sets": 4,
+              "reps": "3-5",
+              "restSeconds": 300,
+              "rpe": "8-9",
+              "notes": "Reduce volume, maintain intensity"
+            },
+            {
+              "exerciseId": "0339",
+              "name": "incline dumbbell press",
+              "sets": 3,
+              "reps": "6-8",
+              "restSeconds": 180,
+              "rpe": "8",
+              "notes": "Moderate volume"
+            },
+            {
+              "exerciseId": "0264",
+              "name": "dumbbell flyes",
+              "sets": 2,
+              "reps": "10-12",
+              "restSeconds": 120,
+              "rpe": "7",
+              "notes": "Light work"
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "name": "Chest B - Consolidation",
+          "exercises": [
+            {
+              "exerciseId": "0340",
+              "name": "incline barbell press",
+              "sets": 4,
+              "reps": "3-5",
+              "restSeconds": 300,
+              "rpe": "8-9",
+              "notes": "Reduced volume"
+            },
+            {
+              "exerciseId": "0258",
+              "name": "dumbbell bench press",
+              "sets": 3,
+              "reps": "6-8",
+              "restSeconds": 180,
+              "rpe": "8",
+              "notes": "Quality over quantity"
+            },
+            {
+              "exerciseId": "0166",
+              "name": "chest dips",
+              "sets": 2,
+              "reps": "8-10",
+              "restSeconds": 150,
+              "rpe": "7",
+              "notes": "Moderate load"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekNumber": 8,
+      "phase": "Deload - Recovery",
+      "workouts": [
+        {
+          "day": 1,
+          "name": "Chest A - Active Recovery",
+          "exercises": [
+            {
+              "exerciseId": "0007",
+              "name": "barbell bench press",
+              "sets": 3,
+              "reps": "8-10",
+              "restSeconds": 180,
+              "rpe": "6",
+              "notes": "50-60% of max weight"
+            },
+            {
+              "exerciseId": "0339",
+              "name": "incline dumbbell press",
+              "sets": 2,
+              "reps": "10-12",
+              "restSeconds": 120,
+              "rpe": "6",
+              "notes": "Light weight, perfect form"
+            },
+            {
+              "exerciseId": "0264",
+              "name": "dumbbell flyes",
+              "sets": 2,
+              "reps": "12-15",
+              "restSeconds": 90,
+              "rpe": "5-6",
+              "notes": "Stretch and recovery"
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "name": "Chest B - Light Session",
+          "exercises": [
+            {
+              "exerciseId": "0340",
+              "name": "incline barbell press",
+              "sets": 3,
+              "reps": "8-10",
+              "restSeconds": 180,
+              "rpe": "6",
+              "notes": "Recovery weight"
+            },
+            {
+              "exerciseId": "0258",
+              "name": "dumbbell bench press",
+              "sets": 2,
+              "reps": "10-12",
+              "restSeconds": 120,
+              "rpe": "6",
+              "notes": "Light and controlled"
+            },
+            {
+              "exerciseId": "0101",
+              "name": "cable crossover",
+              "sets": 2,
+              "reps": "15-20",
+              "restSeconds": 90,
+              "rpe": "5",
+              "notes": "Blood flow work"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

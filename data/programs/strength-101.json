@@ -1,0 +1,622 @@
+{
+  "id": "strength-101-4wk",
+  "name": "Strength 101: Beginner Foundation",
+  "description": "A 4-week beginner strength program focused on the four fundamental compound movements: Squat, Bench Press, Deadlift, and Overhead Press. Perfect for building a solid strength foundation with linear progression.",
+  "durationWeeks": 4,
+  "difficulty": "beginner",
+  "targetMuscles": ["full body"],
+  "equipments": ["barbell", "dumbbell", "bench"],
+  "frequency": 3,
+  "note": "Train 3 days per week (e.g., Monday, Wednesday, Friday) with at least one rest day between sessions. Focus on technique first, then progressively add weight.",
+  "weeks": [
+    {
+      "weekNumber": 1,
+      "phase": "Technique Mastery",
+      "workouts": [
+        {
+          "day": 1,
+          "name": "Session A - Squat Focus",
+          "exercises": [
+            {
+              "exerciseId": "0043",
+              "name": "barbell squat",
+              "sets": 3,
+              "reps": "8-10",
+              "restSeconds": 180,
+              "rpe": "6-7",
+              "notes": "Focus on depth and form - film your sets"
+            },
+            {
+              "exerciseId": "0007",
+              "name": "barbell bench press",
+              "sets": 3,
+              "reps": "8-10",
+              "restSeconds": 150,
+              "rpe": "6-7",
+              "notes": "Full ROM, touch chest lightly"
+            },
+            {
+              "exerciseId": "0026",
+              "name": "bent over barbell row",
+              "sets": 3,
+              "reps": "8-10",
+              "restSeconds": 120,
+              "rpe": "6-7",
+              "notes": "Keep back flat, pull to lower chest"
+            },
+            {
+              "exerciseId": "0368",
+              "name": "leg press",
+              "sets": 2,
+              "reps": "12-15",
+              "restSeconds": 90,
+              "rpe": "6",
+              "notes": "Accessory work for quad development"
+            },
+            {
+              "exerciseId": "1368",
+              "name": "plank",
+              "sets": 3,
+              "reps": "30-45 seconds",
+              "restSeconds": 60,
+              "rpe": "6-7",
+              "notes": "Core stability"
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "name": "Session B - Bench Focus",
+          "exercises": [
+            {
+              "exerciseId": "0007",
+              "name": "barbell bench press",
+              "sets": 3,
+              "reps": "8-10",
+              "restSeconds": 150,
+              "rpe": "6-7",
+              "notes": "Controlled tempo: 2 seconds down, 1 second up"
+            },
+            {
+              "exerciseId": "0042",
+              "name": "barbell deadlift",
+              "sets": 3,
+              "reps": "6-8",
+              "restSeconds": 180,
+              "rpe": "6-7",
+              "notes": "Conventional stance, perfect setup every rep"
+            },
+            {
+              "exerciseId": "0292",
+              "name": "dumbbell shoulder press",
+              "sets": 3,
+              "reps": "8-10",
+              "restSeconds": 120,
+              "rpe": "6-7",
+              "notes": "Full ROM, control at top"
+            },
+            {
+              "exerciseId": "0039",
+              "name": "barbell curl",
+              "sets": 2,
+              "reps": "10-12",
+              "restSeconds": 90,
+              "rpe": "6",
+              "notes": "No swinging, strict form"
+            },
+            {
+              "exerciseId": "1384",
+              "name": "cable triceps pushdown",
+              "sets": 2,
+              "reps": "10-12",
+              "restSeconds": 60,
+              "rpe": "6",
+              "notes": "Keep elbows tucked"
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "name": "Session C - Deadlift Focus",
+          "exercises": [
+            {
+              "exerciseId": "0042",
+              "name": "barbell deadlift",
+              "sets": 3,
+              "reps": "6-8",
+              "restSeconds": 180,
+              "rpe": "6-7",
+              "notes": "Hip hinge pattern, neutral spine"
+            },
+            {
+              "exerciseId": "0043",
+              "name": "barbell squat",
+              "sets": 3,
+              "reps": "8-10",
+              "restSeconds": 180,
+              "rpe": "6-7",
+              "notes": "Consistency in depth"
+            },
+            {
+              "exerciseId": "0411",
+              "name": "barbell overhead press",
+              "sets": 3,
+              "reps": "8-10",
+              "restSeconds": 120,
+              "rpe": "6-7",
+              "notes": "Standing, full lockout overhead"
+            },
+            {
+              "exerciseId": "0419",
+              "name": "dumbbell walking lunge",
+              "sets": 2,
+              "reps": "10 per leg",
+              "restSeconds": 90,
+              "rpe": "6",
+              "notes": "Knee doesn't pass toes"
+            },
+            {
+              "exerciseId": "0365",
+              "name": "leg curl",
+              "sets": 2,
+              "reps": "12-15",
+              "restSeconds": 60,
+              "rpe": "6",
+              "notes": "Hamstring development"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekNumber": 2,
+      "phase": "Technique Mastery",
+      "workouts": [
+        {
+          "day": 1,
+          "name": "Session A - Squat Focus",
+          "exercises": [
+            {
+              "exerciseId": "0043",
+              "name": "barbell squat",
+              "sets": 3,
+              "reps": "8-10",
+              "restSeconds": 180,
+              "rpe": "7",
+              "notes": "Add 2.5-5kg from week 1 if form was perfect"
+            },
+            {
+              "exerciseId": "0007",
+              "name": "barbell bench press",
+              "sets": 3,
+              "reps": "8-10",
+              "restSeconds": 150,
+              "rpe": "7",
+              "notes": "Progressive overload, maintain form"
+            },
+            {
+              "exerciseId": "0026",
+              "name": "bent over barbell row",
+              "sets": 3,
+              "reps": "8-10",
+              "restSeconds": 120,
+              "rpe": "7",
+              "notes": "Slight weight increase"
+            },
+            {
+              "exerciseId": "0368",
+              "name": "leg press",
+              "sets": 2,
+              "reps": "12-15",
+              "restSeconds": 90,
+              "rpe": "6-7",
+              "notes": "Add weight from week 1"
+            },
+            {
+              "exerciseId": "1368",
+              "name": "plank",
+              "sets": 3,
+              "reps": "45-60 seconds",
+              "restSeconds": 60,
+              "rpe": "7",
+              "notes": "Longer holds"
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "name": "Session B - Bench Focus",
+          "exercises": [
+            {
+              "exerciseId": "0007",
+              "name": "barbell bench press",
+              "sets": 3,
+              "reps": "8-10",
+              "restSeconds": 150,
+              "rpe": "7",
+              "notes": "Increase weight from week 1"
+            },
+            {
+              "exerciseId": "0042",
+              "name": "barbell deadlift",
+              "sets": 3,
+              "reps": "6-8",
+              "restSeconds": 180,
+              "rpe": "7",
+              "notes": "Add 2.5-5kg, keep perfect form"
+            },
+            {
+              "exerciseId": "0292",
+              "name": "dumbbell shoulder press",
+              "sets": 3,
+              "reps": "8-10",
+              "restSeconds": 120,
+              "rpe": "7",
+              "notes": "Progress gradually"
+            },
+            {
+              "exerciseId": "0039",
+              "name": "barbell curl",
+              "sets": 2,
+              "reps": "10-12",
+              "restSeconds": 90,
+              "rpe": "6-7",
+              "notes": "Controlled reps"
+            },
+            {
+              "exerciseId": "1384",
+              "name": "cable triceps pushdown",
+              "sets": 2,
+              "reps": "10-12",
+              "restSeconds": 60,
+              "rpe": "6-7",
+              "notes": "Squeeze at bottom"
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "name": "Session C - Deadlift Focus",
+          "exercises": [
+            {
+              "exerciseId": "0042",
+              "name": "barbell deadlift",
+              "sets": 3,
+              "reps": "6-8",
+              "restSeconds": 180,
+              "rpe": "7",
+              "notes": "Progressive load increase"
+            },
+            {
+              "exerciseId": "0043",
+              "name": "barbell squat",
+              "sets": 3,
+              "reps": "8-10",
+              "restSeconds": 180,
+              "rpe": "7",
+              "notes": "Maintain technique"
+            },
+            {
+              "exerciseId": "0411",
+              "name": "barbell overhead press",
+              "sets": 3,
+              "reps": "8-10",
+              "restSeconds": 120,
+              "rpe": "7",
+              "notes": "Add weight if possible"
+            },
+            {
+              "exerciseId": "0419",
+              "name": "dumbbell walking lunge",
+              "sets": 2,
+              "reps": "10 per leg",
+              "restSeconds": 90,
+              "rpe": "6-7",
+              "notes": "Heavier dumbbells"
+            },
+            {
+              "exerciseId": "0365",
+              "name": "leg curl",
+              "sets": 2,
+              "reps": "12-15",
+              "restSeconds": 60,
+              "rpe": "6-7",
+              "notes": "Controlled eccentric"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekNumber": 3,
+      "phase": "Strength Building",
+      "workouts": [
+        {
+          "day": 1,
+          "name": "Session A - Volume Increase",
+          "exercises": [
+            {
+              "exerciseId": "0043",
+              "name": "barbell squat",
+              "sets": 4,
+              "reps": "6-8",
+              "restSeconds": 180,
+              "rpe": "7-8",
+              "notes": "Lower reps, heavier weight, add 1 set"
+            },
+            {
+              "exerciseId": "0007",
+              "name": "barbell bench press",
+              "sets": 4,
+              "reps": "6-8",
+              "restSeconds": 150,
+              "rpe": "7-8",
+              "notes": "Strength phase begins"
+            },
+            {
+              "exerciseId": "0026",
+              "name": "bent over barbell row",
+              "sets": 4,
+              "reps": "6-8",
+              "restSeconds": 120,
+              "rpe": "7-8",
+              "notes": "Add 1 set, increase weight"
+            },
+            {
+              "exerciseId": "0368",
+              "name": "leg press",
+              "sets": 3,
+              "reps": "10-12",
+              "restSeconds": 90,
+              "rpe": "7-8",
+              "notes": "More volume"
+            },
+            {
+              "exerciseId": "1368",
+              "name": "plank",
+              "sets": 3,
+              "reps": "60 seconds",
+              "restSeconds": 60,
+              "rpe": "7-8",
+              "notes": "Full minute holds"
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "name": "Session B - Intensity Increase",
+          "exercises": [
+            {
+              "exerciseId": "0007",
+              "name": "barbell bench press",
+              "sets": 4,
+              "reps": "6-8",
+              "restSeconds": 150,
+              "rpe": "7-8",
+              "notes": "Volume and intensity up"
+            },
+            {
+              "exerciseId": "0042",
+              "name": "barbell deadlift",
+              "sets": 4,
+              "reps": "5-6",
+              "restSeconds": 180,
+              "rpe": "7-8",
+              "notes": "Lower reps, heavier load, add 1 set"
+            },
+            {
+              "exerciseId": "0292",
+              "name": "dumbbell shoulder press",
+              "sets": 4,
+              "reps": "6-8",
+              "restSeconds": 120,
+              "rpe": "7-8",
+              "notes": "Strength work"
+            },
+            {
+              "exerciseId": "0039",
+              "name": "barbell curl",
+              "sets": 3,
+              "reps": "8-10",
+              "restSeconds": 90,
+              "rpe": "7-8",
+              "notes": "Add 1 set"
+            },
+            {
+              "exerciseId": "1384",
+              "name": "cable triceps pushdown",
+              "sets": 3,
+              "reps": "8-10",
+              "restSeconds": 60,
+              "rpe": "7-8",
+              "notes": "Volume increase"
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "name": "Session C - Power Development",
+          "exercises": [
+            {
+              "exerciseId": "0042",
+              "name": "barbell deadlift",
+              "sets": 4,
+              "reps": "5-6",
+              "restSeconds": 180,
+              "rpe": "7-8",
+              "notes": "Peak strength work"
+            },
+            {
+              "exerciseId": "0043",
+              "name": "barbell squat",
+              "sets": 4,
+              "reps": "6-8",
+              "restSeconds": 180,
+              "rpe": "7-8",
+              "notes": "Progressive overload"
+            },
+            {
+              "exerciseId": "0411",
+              "name": "barbell overhead press",
+              "sets": 4,
+              "reps": "6-8",
+              "restSeconds": 120,
+              "rpe": "7-8",
+              "notes": "Add 1 set, heavier weight"
+            },
+            {
+              "exerciseId": "0419",
+              "name": "dumbbell walking lunge",
+              "sets": 3,
+              "reps": "8 per leg",
+              "restSeconds": 90,
+              "rpe": "7-8",
+              "notes": "Heavier load"
+            },
+            {
+              "exerciseId": "0365",
+              "name": "leg curl",
+              "sets": 3,
+              "reps": "10-12",
+              "restSeconds": 60,
+              "rpe": "7-8",
+              "notes": "Strength focus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weekNumber": 4,
+      "phase": "Strength Testing & Deload",
+      "workouts": [
+        {
+          "day": 1,
+          "name": "Session A - Testing",
+          "exercises": [
+            {
+              "exerciseId": "0043",
+              "name": "barbell squat",
+              "sets": 4,
+              "reps": "5-6",
+              "restSeconds": 240,
+              "rpe": "8-9",
+              "notes": "Test your new strength - aim for PR"
+            },
+            {
+              "exerciseId": "0007",
+              "name": "barbell bench press",
+              "sets": 4,
+              "reps": "5-6",
+              "restSeconds": 180,
+              "rpe": "8-9",
+              "notes": "Push for strength gains"
+            },
+            {
+              "exerciseId": "0026",
+              "name": "bent over barbell row",
+              "sets": 4,
+              "reps": "5-6",
+              "restSeconds": 150,
+              "rpe": "8-9",
+              "notes": "Maximum effort"
+            },
+            {
+              "exerciseId": "0368",
+              "name": "leg press",
+              "sets": 2,
+              "reps": "10-12",
+              "restSeconds": 90,
+              "rpe": "7",
+              "notes": "Lighter accessory work"
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "name": "Session B - Peak Testing",
+          "exercises": [
+            {
+              "exerciseId": "0007",
+              "name": "barbell bench press",
+              "sets": 4,
+              "reps": "5-6",
+              "restSeconds": 180,
+              "rpe": "8-9",
+              "notes": "Show your progress"
+            },
+            {
+              "exerciseId": "0042",
+              "name": "barbell deadlift",
+              "sets": 4,
+              "reps": "3-5",
+              "restSeconds": 240,
+              "rpe": "8-9",
+              "notes": "Peak strength display"
+            },
+            {
+              "exerciseId": "0292",
+              "name": "dumbbell shoulder press",
+              "sets": 3,
+              "reps": "6-8",
+              "restSeconds": 120,
+              "rpe": "7-8",
+              "notes": "Moderate work"
+            },
+            {
+              "exerciseId": "0039",
+              "name": "barbell curl",
+              "sets": 2,
+              "reps": "8-10",
+              "restSeconds": 90,
+              "rpe": "6-7",
+              "notes": "Light finish"
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "name": "Session C - Deload",
+          "exercises": [
+            {
+              "exerciseId": "0042",
+              "name": "barbell deadlift",
+              "sets": 3,
+              "reps": "8",
+              "restSeconds": 150,
+              "rpe": "6",
+              "notes": "60% of your max - recovery week"
+            },
+            {
+              "exerciseId": "0043",
+              "name": "barbell squat",
+              "sets": 3,
+              "reps": "8",
+              "restSeconds": 150,
+              "rpe": "6",
+              "notes": "Light weight, perfect form"
+            },
+            {
+              "exerciseId": "0411",
+              "name": "barbell overhead press",
+              "sets": 3,
+              "reps": "8",
+              "restSeconds": 120,
+              "rpe": "6",
+              "notes": "Active recovery"
+            },
+            {
+              "exerciseId": "1368",
+              "name": "plank",
+              "sets": 2,
+              "reps": "45 seconds",
+              "restSeconds": 60,
+              "rpe": "5-6",
+              "notes": "Core maintenance"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

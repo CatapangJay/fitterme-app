@@ -1,0 +1,75 @@
+{
+  "id": "upper-body-power",
+  "name": "Upper Body Power",
+  "description": "An intense upper body session focused on building pressing and pulling strength. Includes chest, back, shoulders, and arms.",
+  "duration": 75,
+  "difficulty": "intermediate",
+  "targetMuscles": ["chest", "back", "shoulders", "arms"],
+  "equipments": ["barbell", "dumbbell", "cable"],
+  "exercises": [
+    {
+      "exerciseId": "0007",
+      "name": "barbell bench press",
+      "sets": 5,
+      "reps": "5-8",
+      "restSeconds": 180,
+      "notes": "Heavy weight, power focus"
+    },
+    {
+      "exerciseId": "0026",
+      "name": "bent over barbell row",
+      "sets": 5,
+      "reps": "6-8",
+      "restSeconds": 150,
+      "notes": "Match bench press volume"
+    },
+    {
+      "exerciseId": "0340",
+      "name": "incline barbell press",
+      "sets": 4,
+      "reps": "8-10",
+      "restSeconds": 150,
+      "notes": "Upper chest development"
+    },
+    {
+      "exerciseId": "0432",
+      "name": "weighted pull-up",
+      "sets": 4,
+      "reps": "6-10",
+      "restSeconds": 150,
+      "notes": "Add weight if possible"
+    },
+    {
+      "exerciseId": "0411",
+      "name": "barbell overhead press",
+      "sets": 4,
+      "reps": "8-10",
+      "restSeconds": 120,
+      "notes": "Standing, full ROM"
+    },
+    {
+      "exerciseId": "0166",
+      "name": "chest dips",
+      "sets": 3,
+      "reps": "10-12",
+      "restSeconds": 120,
+      "notes": "Lean forward for chest"
+    },
+    {
+      "exerciseId": "0152",
+      "name": "cable row",
+      "sets": 3,
+      "reps": "12-15",
+      "restSeconds": 90,
+      "notes": "Squeeze at contraction"
+    },
+    {
+      "exerciseId": "0101",
+      "name": "cable crossover",
+      "sets": 3,
+      "reps": "15-20",
+      "restSeconds": 60,
+      "notes": "Pump finisher"
+    }
+  ]
+}

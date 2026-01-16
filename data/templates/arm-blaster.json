@@ -1,0 +1,83 @@
+{
+  "id": "arm-blaster",
+  "name": "Arm Blaster",
+  "description": "A dedicated arm workout targeting biceps, triceps, and forearms. Perfect for sleeve-busting gains and arm development.",
+  "duration": 45,
+  "difficulty": "beginner",
+  "targetMuscles": ["biceps", "triceps", "forearms"],
+  "equipments": ["barbell", "dumbbell", "cable"],
+  "exercises": [
+    {
+      "exerciseId": "0039",
+      "name": "barbell curl",
+      "sets": 4,
+      "reps": "8-12",
+      "restSeconds": 90,
+      "notes": "Strict form, no momentum"
+    },
+    {
+      "exerciseId": "0173",
+      "name": "close grip bench press",
+      "sets": 4,
+      "reps": "8-12",
+      "restSeconds": 120,
+      "notes": "Hands shoulder-width apart"
+    },
+    {
+      "exerciseId": "0325",
+      "name": "hammer curl",
+      "sets": 3,
+      "reps": "10-12",
+      "restSeconds": 90,
+      "notes": "Neutral grip, targets brachialis"
+    },
+    {
+      "exerciseId": "1384",
+      "name": "cable triceps pushdown",
+      "sets": 3,
+      "reps": "12-15",
+      "restSeconds": 60,
+      "notes": "Full extension at bottom"
+    },
+    {
+      "exerciseId": "0431",
+      "name": "preacher curl",
+      "sets": 3,
+      "reps": "10-12",
+      "restSeconds": 90,
+      "notes": "Biceps isolation"
+    },
+    {
+      "exerciseId": "0304",
+      "name": "overhead triceps extension",
+      "sets": 3,
+      "reps": "10-12",
+      "restSeconds": 90,
+      "notes": "Full stretch at bottom"
+    },
+    {
+      "exerciseId": "0157",
+      "name": "concentration curl",
+      "sets": 3,
+      "reps": "12-15",
+      "restSeconds": 60,
+      "notes": "Peak contraction focus"
+    },
+    {
+      "exerciseId": "0225",
+      "name": "dumbbell kickback",
+      "sets": 3,
+      "reps": "12-15",
+      "restSeconds": 60,
+      "notes": "Lock out fully at top"
+    },
+    {
+      "exerciseId": "0439",
+      "name": "wrist curl",
+      "sets": 2,
+      "reps": "15-20",
+      "restSeconds": 45,
+      "notes": "Forearm finisher"
+    }
+  ]
+}

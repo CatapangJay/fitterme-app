@@ -1,0 +1,75 @@
+{
+  "id": "full-body-reset",
+  "name": "Full Body Reset",
+  "description": "A comprehensive full-body workout perfect for getting back on track or as a standalone session. Hits all major muscle groups with compound movements.",
+  "duration": 60,
+  "difficulty": "beginner",
+  "targetMuscles": ["full body"],
+  "equipments": ["barbell", "dumbbell", "cable"],
+  "exercises": [
+    {
+      "exerciseId": "0043",
+      "name": "barbell squat",
+      "sets": 4,
+      "reps": "10-12",
+      "restSeconds": 180,
+      "notes": "Focus on depth and control"
+    },
+    {
+      "exerciseId": "0007",
+      "name": "barbell bench press",
+      "sets": 4,
+      "reps": "10-12",
+      "restSeconds": 150,
+      "notes": "Full ROM, controlled tempo"
+    },
+    {
+      "exerciseId": "0042",
+      "name": "barbell deadlift",
+      "sets": 3,
+      "reps": "8-10",
+      "restSeconds": 180,
+      "notes": "Perfect form, neutral spine"
+    },
+    {
+      "exerciseId": "0026",
+      "name": "bent over barbell row",
+      "sets": 3,
+      "reps": "10-12",
+      "restSeconds": 120,
+      "notes": "Pull to lower chest"
+    },
+    {
+      "exerciseId": "0292",
+      "name": "dumbbell shoulder press",
+      "sets": 3,
+      "reps": "10-12",
+      "restSeconds": 120,
+      "notes": "Full lockout overhead"
+    },
+    {
+      "exerciseId": "0365",
+      "name": "leg curl",
+      "sets": 3,
+      "reps": "12-15",
+      "restSeconds": 90,
+      "notes": "Hamstring isolation"
+    },
+    {
+      "exerciseId": "0039",
+      "name": "barbell curl",
+      "sets": 2,
+      "reps": "12-15",
+      "restSeconds": 60,
+      "notes": "Strict form, no swinging"
+    },
+    {
+      "exerciseId": "1368",
+      "name": "plank",
+      "sets": 3,
+      "reps": "60 seconds",
+      "restSeconds": 60,
+      "notes": "Core finisher"
+    }
+  ]
+}

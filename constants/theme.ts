@@ -1,10 +1,13 @@
 /**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://reactnativeunistyles.vercel.app), etc.
+ * Theme Configuration
+ * Re-exports the comprehensive design system from colors.ts
+ * Kept for backwards compatibility with existing components
  */
 
 import { Platform } from 'react-native';
+import { Colors as DesignSystemColors } from './colors';
 
+// Legacy theme colors (kept for backwards compatibility)
 const tintColorLight = '#0a7ea4';
 const tintColorDark = '#fff';
 
@@ -16,6 +19,8 @@ export const Colors = {
     icon: '#687076',
     tabIconDefault: '#687076',
     tabIconSelected: tintColorLight,
+    cardBackground: '#f9f9f9',
+    border: '#e0e0e0',
   },
   dark: {
     text: '#ECEDEE',
@@ -24,8 +29,13 @@ export const Colors = {
     icon: '#9BA1A6',
     tabIconDefault: '#9BA1A6',
     tabIconSelected: tintColorDark,
+    cardBackground: '#1f2023',
+    border: '#2a2c2e',
   },
 };
+
+// Export the comprehensive design system
+export { DesignSystemColors };
 
 export const Fonts = Platform.select({
   ios: {
@@ -51,3 +61,4 @@ export const Fonts = Platform.select({
     mono: "SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace",
   },
 });
+

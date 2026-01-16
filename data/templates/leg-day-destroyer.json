@@ -1,0 +1,91 @@
+{
+  "id": "leg-day-destroyer",
+  "name": "Leg Day Destroyer",
+  "description": "A complete lower body workout hitting quads, hamstrings, glutes, and calves. Get ready for serious leg gains and DOMS.",
+  "duration": 75,
+  "difficulty": "intermediate",
+  "targetMuscles": ["quads", "hamstrings", "glutes", "calves"],
+  "equipments": ["barbell", "dumbbell", "machine"],
+  "exercises": [
+    {
+      "exerciseId": "0043",
+      "name": "barbell squat",
+      "sets": 5,
+      "reps": "6-8",
+      "restSeconds": 180,
+      "notes": "King of leg exercises"
+    },
+    {
+      "exerciseId": "0388",
+      "name": "romanian deadlift",
+      "sets": 4,
+      "reps": "8-10",
+      "restSeconds": 150,
+      "notes": "Hamstring and glute focus"
+    },
+    {
+      "exerciseId": "0368",
+      "name": "leg press",
+      "sets": 4,
+      "reps": "10-12",
+      "restSeconds": 120,
+      "notes": "Deep ROM, full quad stretch"
+    },
+    {
+      "exerciseId": "0365",
+      "name": "leg curl",
+      "sets": 4,
+      "reps": "10-12",
+      "restSeconds": 90,
+      "notes": "Controlled eccentric"
+    },
+    {
+      "exerciseId": "0061",
+      "name": "bulgarian split squat",
+      "sets": 3,
+      "reps": "10-12 per leg",
+      "restSeconds": 120,
+      "notes": "Rear foot elevated"
+    },
+    {
+      "exerciseId": "0371",
+      "name": "leg extension",
+      "sets": 3,
+      "reps": "12-15",
+      "restSeconds": 90,
+      "notes": "Quad isolation, squeeze at top"
+    },
+    {
+      "exerciseId": "0419",
+      "name": "dumbbell walking lunge",
+      "sets": 3,
+      "reps": "12 per leg",
+      "restSeconds": 90,
+      "notes": "Stretch the glutes"
+    },
+    {
+      "exerciseId": "0145",
+      "name": "cable pull-through",
+      "sets": 3,
+      "reps": "15-20",
+      "restSeconds": 60,
+      "notes": "Hip hinge pattern"
+    },
+    {
+      "exerciseId": "0459",
+      "name": "standing calf raise",
+      "sets": 4,
+      "reps": "15-20",
+      "restSeconds": 60,
+      "notes": "Full ROM, stretch at bottom"
+    },
+    {
+      "exerciseId": "1348",
+      "name": "glute bridge",
+      "sets": 3,
+      "reps": "20-25",
+      "restSeconds": 60,
+      "notes": "Burnout finisher"
+    }
+  ]
+}
